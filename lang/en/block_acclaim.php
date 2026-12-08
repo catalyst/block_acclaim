@@ -31,6 +31,7 @@ $string['acclaim:myaddinstance'] = 'Add a new Credly block to the My Moodle page
 $string['acclaim_badges'] = 'Credly Badges';
 $string['config_header'] = 'Create a new Credly block for this course';
 $string['config_instructions'] = 'This block will issue an Credly badge on course completion. The badge may be selected from the course page.';
+$string['eventbadgeissued'] = 'Badge issued';
 $string['expires'] = 'Expires';
 $string['pluginname'] = 'Credly';
 $string['privacy:metadata'] = 'The Credly block only stores course and badge template details. User data is stored in a temporary table and removed once issued';

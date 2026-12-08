@@ -24,6 +24,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version = 2026110201; // YYYYMMDDHH (year, month, day, 24-hr time)
+$plugin->version = 2026110202; // YYYYMMDDHH (year, month, day, 24-hr time)
+$plugin->release = '2026110202';
 $plugin->requires  = 2026100500; // Requires Moodle 5.3.
 $plugin->component = 'block_acclaim'; // Full name of the plugin (used for diagnostics)

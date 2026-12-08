@@ -42,7 +42,7 @@ class block_acclaim_create_pending_badge extends \core\event\base {
      * @return string
      */
     public static function get_name() {
-        return get_string('eventbadgeissued', 'acclaim');
+        return get_string('eventbadgeissued', 'block_acclaim');
     }
 
     /**
