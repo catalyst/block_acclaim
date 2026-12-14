@@ -19,6 +19,7 @@ use core_privacy\local\request\approved_contextlist;
 use core_privacy\local\request\approved_userlist;
 use core_privacy\local\request\userlist;
 use core_privacy\tests\provider_testcase;
+use PHPUnit\Framework\Attributes\CoversClass;
 
 /**
  * Privacy provider tests.
@@ -26,8 +27,8 @@ use core_privacy\tests\provider_testcase;
  * @package    block_acclaim
  * @copyright  2020 Credly, Inc. <http://youracclaim.com>
  * @license    https://opensource.org/licenses/MIT
- * @covers     \block_acclaim\privacy\provider
  */
+#[CoversClass(provider::class)]
 final class provider_test extends provider_testcase {
     /**
      * Insert a pending badge row for a user.
